@@ -1,0 +1,34 @@
+.carousel-indicators [data-bs-target] {
+    background-color: #0d6efd;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+  }
+  
+  .carousel-indicators .active {
+    background-color: #084298; 
+  }
+  /* modré pozadí textové části */
+/* modré pozadí textové části */
+.text-box {
+    background-color: #0d6efd; /* Bootstrap primary */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertikální centrování obsahu */
+  }
+  
+  /* modré indikátory */
+  .carousel-indicators [data-bs-target] {
+    background-color: #0d6efd;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+  }
+  
+  .carousel-indicators .active {
+    background-color: #084298;
+  }
+
+  .y {
+    background-color: #3284ff; 
+  }
