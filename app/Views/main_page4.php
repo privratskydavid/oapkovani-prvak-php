@@ -12,7 +12,7 @@
         <div class="row g-0 h-100">
           <div class="col-6 position-relative">
             <div class="ratio ratio-1x1">
-              <img src="images/players/stoppen-tadeas.png" class="img-fluid rounded-start" alt="David Tkáč">
+              <img src="<?= base_url('images/players/stoppen-tadeas.png')?>" class="img-fluid rounded-start" alt="David Tkáč">
             </div>
             <span class="fi fi-cz position-absolute top-0 start-0 m-2 fs-2"></span>
           </div>
@@ -31,7 +31,7 @@
         <div class="row g-0 h-100">
           <div class="col-6 position-relative">
             <div class="ratio ratio-1x1">
-              <img src="images/players/hadas-matej.png" class="img-fluid rounded-start" alt="Janotka">
+              <img src="<?= base_url('images/players/hadas-matej.png')?>" class="img-fluid rounded-start" alt="Janotka">
             </div>
             <span class="fi fi-cz position-absolute top-0 start-0 m-2 fs-2"></span>
           </div>
@@ -50,7 +50,7 @@
         <div class="row g-0 h-100">
           <div class="col-6 position-relative">
             <div class="ratio ratio-1x1">
-              <img src="images/players/dohnalek-adam.png" class="img-fluid rounded-start" alt="Janošek">
+              <img src="<?= base_url('images/players/dohnalek-adam.png')?>" class="img-fluid rounded-start" alt="Janošek">
             </div>
             <span class="fi fi-cz position-absolute top-0 start-0 m-2 fs-2"></span>
           </div>
@@ -69,7 +69,7 @@
         <div class="row g-0 h-100">
           <div class="col-6 position-relative">
             <div class="ratio ratio-1x1">
-              <img src="images/players/slama-jiri.png" class="img-fluid rounded-start" alt="Janošek">
+              <img src="<?= base_url('images/players/slama-jiri.png')?>" class="img-fluid rounded-start" alt="Janošek">
             </div>
             <span class="fi fi-cz position-absolute top-0 start-0 m-2 fs-2"></span>
           </div>
@@ -88,7 +88,7 @@
         <div class="row g-0 h-100">
           <div class="col-6 position-relative">
             <div class="ratio ratio-1x1">
-              <img src="images/players/breite-radim.png" class="img-fluid rounded-start" alt="Janošek">
+              <img src="<?= base_url('images/players/breite-radim.png')?>" class="img-fluid rounded-start" alt="Janošek">
             </div>
             <span class="fi fi-cz position-absolute top-0 start-0 m-2 fs-2"></span>
           </div>
@@ -107,7 +107,7 @@
         <div class="row g-0 h-100">
           <div class="col-6 position-relative">
             <div class="ratio ratio-1x1">
-              <img src="images/players/kliment-jan.png" class="img-fluid rounded-start" alt="Janošek">
+              <img src="<?= base_url('images/players/kliment-jan.png')?>" class="img-fluid rounded-start" alt="Janošek">
             </div>
             <span class="fi fi-cz position-absolute top-0 start-0 m-2 fs-2"></span>
           </div>
